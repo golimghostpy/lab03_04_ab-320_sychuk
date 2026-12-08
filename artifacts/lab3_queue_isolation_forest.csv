@@ -1,0 +1,11 @@
+method,rank,event_id,is_suspicious,iso_score,failed_attempts_24h,login_velocity_1h,distance_from_usual_km
+Isolation Forest,1,evt_001290,0,-0.7445301104184632,0.0,1.0,20000.0
+Isolation Forest,2,evt_001131,1,-0.7300716225951619,5.0,12.0,1977.8
+Isolation Forest,3,evt_000667,0,-0.7279898120065318,0.0,2.0,20000.0
+Isolation Forest,4,evt_000717,1,-0.6980897155769333,4.0,11.0,738.1
+Isolation Forest,5,evt_000138,1,-0.6849030785570195,1.0,7.0,10293.4
+Isolation Forest,6,evt_000661,1,-0.6804386845181958,1.0,10.0,9378.9
+Isolation Forest,7,evt_001267,1,-0.6763674183527848,1.0,8.0,9550.9
+Isolation Forest,8,evt_001001,1,-0.6717643347926254,2.0,10.0,7507.2
+Isolation Forest,9,evt_001035,1,-0.6361176459325614,1.0,6.0,7879.6
+Isolation Forest,10,evt_000497,1,-0.6111502960759817,3.0,8.0,40.1
